@@ -1,0 +1,1 @@
+The Java MapReduce library has the ability to run a "map only" job, or a complete map-shuffle-reduce job.
