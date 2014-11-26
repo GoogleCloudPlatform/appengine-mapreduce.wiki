@@ -11,6 +11,8 @@ The App Engine adaptation of Google's MapReduce model is optimized for the needs
 - Processing rate limiting to slow down your mapper functions and space out the work, helping you avoid exceeding your resource quotas
 
 
+***
+
 1. [Creating and Running a Job](https://github.com/GoogleCloudPlatform/appengine-mapreduce/wiki/3.1-Creating-and-Running-a-Job)
 1. [Example Code](https://github.com/GoogleCloudPlatform/appengine-mapreduce/wiki/3.2-Example-Code)
 1. [The MapreducePipeline Class](https://github.com/GoogleCloudPlatform/appengine-mapreduce/wiki/3.3--The-MapreducePipeline-Class)
