@@ -9,3 +9,9 @@ The App Engine adaptation of Google's MapReduce model is optimized for the needs
 - Standard output writers
 - Status pages to let you see how your jobs are running
 - Processing rate limiting to slow down your mapper functions and space out the work, helping you avoid exceeding your resource quotas
+
+
+[Creating and Running a Job](https://github.com/GoogleCloudPlatform/appengine-mapreduce/wiki/3.1-Creating-and-Running-a-Job)
+[Example Code](https://github.com/GoogleCloudPlatform/appengine-mapreduce/wiki/3.2-Example-Code)
+[The MapreducePipeline Class](https://github.com/GoogleCloudPlatform/appengine-mapreduce/wiki/3.3--The-MapreducePipeline-Class)
+[Readers and Writers](https://github.com/GoogleCloudPlatform/appengine-mapreduce/wiki/3.4-Readers-and-Writers)
