@@ -6,3 +6,7 @@ MapReduce is a programming model for processing large amounts of data in a paral
 * Exporting data for external analysis
 
 With the App Engine MapReduce libraries, your code can run efficiently and  scale automatically. App Engine takes care of the details of partitioning the input data, scheduling execution across a set of machines, handling failures, and reading/writing to the Google Cloud platform. 
+
+See the documentation:
+[For Java](https://github.com/GoogleCloudPlatform/appengine-mapreduce/wiki/2-MapReduce-for-Java)
+[For Python](https://github.com/GoogleCloudPlatform/appengine-mapreduce/wiki/3-MapReduce-for-Python)
