@@ -12,7 +12,7 @@ The App Engine adaptation of Google's MapReduce model is optimized for the needs
 
 
 The python MapReduce code uses Pypi for dependency management. To build the library you will need to run pip as follows:
-pip install -r src/requirements.txt -t src/
+`pip install -r src/requirements.txt -t src/`
 From within the python directory of the source tree.
 
 ***
