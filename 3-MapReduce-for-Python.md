@@ -11,9 +11,13 @@ The App Engine adaptation of Google's MapReduce model is optimized for the needs
 - Processing rate limiting to slow down your mapper functions and space out the work, helping you avoid exceeding your resource quotas
 
 
-The python MapReduce code uses Pypi for dependency management. To build the library you will need to run pip as follows:
+To build the library and the demo application, run the provided build script as follows from within the python sub-directory of the source tree:
+
+`./build.sh build_demo`
+
+The python MapReduce code uses Pypi for dependency management. The build script runs the pip commands for you. If you prefer, you may run pip directly using the following command:
+
 `pip install -r src/requirements.txt -t src/`
-From within the python directory of the source tree.
 
 ***
 
