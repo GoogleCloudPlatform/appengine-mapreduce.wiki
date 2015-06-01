@@ -17,9 +17,9 @@ To build the library and the demo application, run the provided build script as 
 
 To run the demo from your local computer:
 * `./build.sh run_demo`. . 
-* then go to:  http://localhost:8080/_ah/login 
+* then go to:  [http://localhost:8080/_ah/login](http://localhost:8080/_ah/login)
 * check the box that says "Sign in as Administrator" and click login.
-* Then if you go to: http://localhost:8080  you can interact with the demo application to run 3 different MapReduce jobs over a zip of text files.
+* Then if you go to: [http://localhost:8080](http://localhost:8080)  you can interact with the demo application to run 3 different MapReduce jobs over a zip of text files.
 
 The python MapReduce code uses Pypi for dependency management. The build script runs the pip commands for you. If you prefer, you may run pip directly using the following command:
 
