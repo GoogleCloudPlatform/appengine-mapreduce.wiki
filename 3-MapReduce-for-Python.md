@@ -16,7 +16,7 @@ To build the library and the demo application, run the provided build script as 
 `./build.sh build_demo`
 
 To run the demo from your local computer:
-* `./build.sh build_demo`. . 
+* `./build.sh run_demo`. . 
 * then go to:  http://localhost:8080/_ah/login 
 * check the box that says "Sign in as Administrator" and click login.
 * Then if you go to: http://localhost:8080  you can interact with the demo application to run 3 different MapReduce jobs over a zip of text files.
