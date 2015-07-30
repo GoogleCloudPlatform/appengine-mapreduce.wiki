@@ -31,3 +31,6 @@ The python MapReduce code uses Pypi for dependency management. The build script 
 1. [Example Code](https://github.com/GoogleCloudPlatform/appengine-mapreduce/wiki/3.2-Example-Code)
 1. [The MapreducePipeline Class](https://github.com/GoogleCloudPlatform/appengine-mapreduce/wiki/3.3--The-MapreducePipeline-Class)
 1. [Readers and Writers](https://github.com/GoogleCloudPlatform/appengine-mapreduce/wiki/3.4-Readers-and-Writers)
+
+# Tutorial
+[A tutorial walking through how to use the library](http://sookocheff.com/series/mapreduce-api/)
