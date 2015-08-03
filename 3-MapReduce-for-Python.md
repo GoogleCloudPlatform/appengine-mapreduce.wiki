@@ -34,4 +34,5 @@ The python MapReduce code uses Pypi for dependency management. The build script 
 
 # Tutorial
 [A short guide in using the library](http://wisestamp.com/blog/mapreduce-on-app-engine-made-easy/)
+
 [A longer tutorial walking through how to use the library](http://sookocheff.com/series/mapreduce-api/)
